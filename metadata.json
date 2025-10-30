@@ -1,0 +1,5 @@
+{
+  "name": "AI Fashion Stylist",
+  "description": "Upload a photo of a person and describe a new outfit to see them instantly try it on. This app uses AI to change the clothes in your image.",
+  "requestFramePermissions": []
+}
